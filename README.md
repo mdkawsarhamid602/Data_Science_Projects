@@ -1,2 +1,2 @@
 # Data_Science_Projects
-my data science learning projezcts
+my data science learning project
